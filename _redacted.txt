@@ -1,0 +1,2 @@
+GitHub tokens in these files were replaced with [REDACTED_GITHUB_TOKEN]:
+pylint-dev__pylint-4661/pylint-dev__pylint-4661.traj
